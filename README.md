@@ -1,4 +1,4 @@
-# SQL Mastery Hub
+# COMPLETE SQL 
 
 A structured repository covering SQL from fundamentals to advanced concepts, designed for **Data Science, Machine Learning, Data Engineering, and technical interviews**.
 
